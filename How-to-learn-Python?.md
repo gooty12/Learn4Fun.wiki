@@ -52,10 +52,10 @@ Useful when you want to loop using index.
 `divmod(a, b)` returns `(a // b, a % b)` for integers.
 `abs()`, `pow(1000, 123 [,12])` computes `(1000 ** 123) mod 12` efficiently,
 
-`int("1010", 2) converts str to integer of base 2 i.e. 10 (default base is 10).
-`float("10209.78") returns equivalent float value. Always base 10, of course.
+`int("1010", 2)` converts str to an integer of base 2 i.e. `10` (default base is 10).
+`float("10209.78")` returns equivalent float value. Always base 10, of course.
 
- `bin(10)` returns "0b1010". Use `format(10, 'b') to eliminate the prefix "0b".
+ `bin(10)` returns `"0b1010"`. Use `format(10, 'b') to eliminate the prefix `"0b"`.
 Similarly, `hex(n)` and `oct(n)` exist.
 
 Common operations on all iterables: `in`, `not in`, `all`, `any`, `filter(filterFunc, ls)`
