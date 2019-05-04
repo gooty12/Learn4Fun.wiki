@@ -57,6 +57,10 @@ To create dicts: `dict(one=1, two=2, three=3)`, or `dict([("one", 1), ("two", 2)
  `bin(10)` returns `"0b1010"`. Use `format(10, 'b')` to eliminate the prefix `"0b"`.
 Similarly, `hex(n)` and `oct(n)` exist.
 
+`map(func, itrbl1, itrb2, ....)`, `zip(itrbl1, itrbl2, ...)`.
+
+`max(1, 2, 3, ....)` and  `max([1, 2, 3])` and `max([obj1, obj2, obj3], key=lambda obj: obj[sort_key], defualt = default_value)`
+
 Common operations on all iterables: `in`, `not in`, `all`, `any`, `filter(filterFunc, ls)`
 
 # Lists
