@@ -38,7 +38,6 @@ Strings, tuples are immutable. Lists are mutable.
 
 `enumerate(['A', 'B', 'C'])` returns an enumerate object pairing each string with a constant/index.
 Useful when you want to loop using index.
-
 `for indx, val in enumerate(['A', 'B', 'C']):    print(indx, val)`
 
 `chr(97)` returns "a", `ord("a") returns 97.
