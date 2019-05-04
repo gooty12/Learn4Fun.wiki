@@ -16,17 +16,54 @@ Use triple quotes for multi-line strings. Also, works as multi-line comments.
 
 `comments or strings '''`
 
-Sequences are container objects whose elements are stored as a sequence. Indexing makes sense here!
+Iterables are collections or containers that allow you to iterate over its contents. 
+Iterator is the object that provides the functionality for iterating. Every iterator is also an iterable. 
+`itr(obj)` returns an iterator over the obj. `next(itr_obj)` returns next element.
+`itr(itr_obj)` returns the itr_obj back as is.
+
+Sequences are iterables that store data sequentially. Efficient indexing.
 E.g: Lists, Strings, Tuples.
 
-Iterables are containers where there's some way to iterate over the containing elements. Indexing doesn't make sense.
-E.g: All sequences plus Sets, Maps.
+`for in obj: ...` statement calls iter(obj) under the hood.
 
 Strings, tuples are immutable. Lists are mutable.
 
 `print("This string ends with ',' instead of a newline", end=",")`
 
-## Lists
+# Built-in functions
+
+`dir()` returns list of names in current scope. 
+`help()` spits out documentation available for that argument.
+
+`itr()`, `next()`. 
+`enumerate(['A', 'B', 'C'])` returns an enumerate object pairing each string with a constant/index.
+Useful when you want to loop using index.
+`for indx, val in enumerate(['A', 'B', 'C']):`
+
+  `print(indx, val)`
+
+
+`chr(97)` returns "a", `ord("a") returns 97.
+
+`divmod(a, b)` returns `(a // b, a % b)` for integers.
+`abs()`, `pow(1000, 123 [,12])` computes `(1000 ** 123) mod 12` efficiently,
+
+`int("1010", 2) converts str to integer of base 2 i.e. 10 (default base is 10).
+`float("10209.78") returns equivalent float value. Always base 10, of course.
+
+ `bin(10)` returns "0b1010". Use `format(10, 'b') to eliminate the prefix "0b".
+Similarly, `hex(n)` and `oct(n)` exist.
+
+Common operations on all iterables: `in`, `not in`, `all`, `any`, `filter(filterFunc, ls)`
+
+# Lists
+
+`[1, 2, 3, 4]` or `list((1, 2, 3, 4))`
+
+Some common operations:  (returns an iterator object, not iterable),
+
+append, extend, copy, sort, reverse, 
+
 
 
 
