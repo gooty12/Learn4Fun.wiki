@@ -10,7 +10,7 @@ Accessing an undefined value is an error.
 
 Use triple quotes for multi-line strings. Also, works as multi-line comments.
 
-`''' multi`
-`line`
-`comments or strings '''`
+`''' multi
+line
+comments or strings '''`
 
