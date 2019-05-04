@@ -16,3 +16,17 @@ Use triple quotes for multi-line strings. Also, works as multi-line comments.
 
 `comments or strings '''`
 
+Sequences are container objects whose elements are stored as a sequence. Indexing makes sense here!
+E.g: Lists, Strings, Tuples.
+
+Iterables are containers where there's some way to iterate over the containing elements. Indexing doesn't make sense.
+E.g: All sequences plus Sets, Maps.
+
+Strings, tuples are immutable. Lists are mutable.
+
+`print("This string ends with ',' instead of a newline", end=",")`
+
+# Lists
+
+
+
