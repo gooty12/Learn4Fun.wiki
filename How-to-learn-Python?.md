@@ -24,7 +24,10 @@ Iterator is the object that provides the functionality for iterating. Every iter
 Sequences are iterables that store data sequentially. Efficient indexing.
 E.g: Lists, Strings, Tuples.
 
-`for in obj: ...` statement calls iter(obj) under the hood.
+`for in obj:`
+
+  `...` 
+statement calls iter(obj) under the hood.
 
 Strings, tuples are immutable. Lists are mutable.
 
@@ -35,9 +38,9 @@ Strings, tuples are immutable. Lists are mutable.
 `dir()` returns list of names in current scope. 
 `help()` spits out documentation available for that argument.
 
-`itr()`, `next()`. 
 `enumerate(['A', 'B', 'C'])` returns an enumerate object pairing each string with a constant/index.
 Useful when you want to loop using index.
+
 `for indx, val in enumerate(['A', 'B', 'C']):`
 
   `print(indx, val)`
