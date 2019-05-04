@@ -24,10 +24,7 @@ Iterator is the object that provides the functionality for iterating. Every iter
 Sequences are iterables that store data sequentially. Efficient indexing.
 E.g: Lists, Strings, Tuples.
 
-`for in obj:`
-
-`    ...` 
-
+`for in obj:    ...` 
 statement calls iter(obj) under the hood.
 
 Strings, tuples are immutable. Lists are mutable.
@@ -42,10 +39,7 @@ Strings, tuples are immutable. Lists are mutable.
 `enumerate(['A', 'B', 'C'])` returns an enumerate object pairing each string with a constant/index.
 Useful when you want to loop using index.
 
-`for indx, val in enumerate(['A', 'B', 'C']):`
-
-`    print(indx, val)`
-
+`for indx, val in enumerate(['A', 'B', 'C']):    print(indx, val)`
 
 `chr(97)` returns "a", `ord("a") returns 97.
 
@@ -55,7 +49,7 @@ Useful when you want to loop using index.
 `int("1010", 2)` converts str to an integer of base 2 i.e. `10` (default base is 10).
 `float("10209.78")` returns equivalent float value. Always base 10, of course.
 
- `bin(10)` returns `"0b1010"`. Use `format(10, 'b') to eliminate the prefix `"0b"`.
+ `bin(10)` returns `"0b1010"`. Use `format(10, 'b')` to eliminate the prefix `"0b"`.
 Similarly, `hex(n)` and `oct(n)` exist.
 
 Common operations on all iterables: `in`, `not in`, `all`, `any`, `filter(filterFunc, ls)`
