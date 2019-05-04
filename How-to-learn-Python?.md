@@ -21,6 +21,8 @@ Iterator is the object that provides the functionality for iterating. Every iter
 `itr(obj)` returns an iterator over the obj. `next(itr_obj)` returns next element.
 `itr(itr_obj)` returns the itr_obj back as is.
 
+Iterators are lazy.
+
 Sequences are iterables that store data sequentially. Efficient indexing.
 __E.g:__ Lists, Strings, Tuples.
 
@@ -40,6 +42,11 @@ Strings, tuples are immutable. Lists are mutable.
 __Idiom__: `for indx, val in enumerate(['A', 'B', 'C']):    print(indx, val)`
 
 `chr(97)` returns "a", `ord("a") returns 97.
+`str(obj)` returns string version of the object.
+
+`tuple(itrbl)`, `set(itrbl)`, `list(itrbl)` take any iterable and return corresponding obj.
+
+To create dicts: `dict(one=1, two=2, three=3)`, or `dict([("one", 1), ("two", 2), ("three", 3)])`, or `dict(another_dict)`, or `dict(another_dict, additional_key1=1, additional_key2=2)`.
 
 `divmod(a, b)` returns `(a // b, a % b)` for integers.
 `abs()`, `pow(1000, 123 [,12])` computes `(1000 ** 123) mod 12` efficiently,
