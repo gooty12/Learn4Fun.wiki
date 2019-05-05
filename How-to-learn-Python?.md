@@ -61,6 +61,16 @@ Similarly, `hex(n)` and `oct(n)` exist.
 
 `max(1, 2, 3, ....)` and  `max([1, 2, 3])` and `max([obj1, obj2, obj3], key=lambda obj: obj[sort_key], defualt = default_value)`
 
+`len(s)` returns the length of the sequence type.
+
+`reversed(seq)` returns an iterator that lets you iterate in reverse order.
+
+`sorted(["Adnb", "aBjs"], key=str.lower, reverse=True)` returns __new__ reverse sorted list using `key(elem)` as sort-priority of an element.
+
+`round()` rounds a number.
+
+`sum(itrbl, start=0)` returns summation over all elements and the start.
+
 Common operations on all iterables: `in`, `not in`, `all`, `any`, `filter(filterFunc, ls)`
 
 # Lists
@@ -70,6 +80,10 @@ Common operations on all iterables: `in`, `not in`, `all`, `any`, `filter(filter
 Some common operations:  (returns an iterator object, not iterable),
 
 append, extend, copy, sort, reverse, 
+
+# Range
+
+range is an immutable _sequence_ type. Stores only start, stop and step attributes. Memory-efficient than lists.
 
 
 
