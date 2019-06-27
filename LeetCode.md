@@ -2,5 +2,4 @@
 Do 3 problems per sitting - sort mediums according to acceptance and try to do a mix of problems (one from 30-35%). If you can't complete all three mention the no.of problems solved. 
 
 # Sittings:
-No.of sittings - No.of problems solved in the last sitting if incomplete
-1 - 1
+1 (No.of sittings) : 1 (No.of problems solved in the last sitting if incomplete)
